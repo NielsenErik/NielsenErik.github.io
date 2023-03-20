@@ -1,10 +1,11 @@
 import { createRoot } from "react-dom/client";
 import BrowserRoutes from "./NavBar"
+import HeroHeader from "./Header";
 
 const App = () => {
   return (
     <div>
-      <h1>Erik Nielsen</h1>
+      <HeroHeader />
       <BrowserRoutes />
     </div>
   );
