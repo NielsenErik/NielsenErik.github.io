@@ -1,4 +1,12 @@
-h1 {
+* {
+    box-sizing:border-box;
+};
+
+body {
+    margin:0;
+};
+
+header {
 /* Erik Nielsen */
 
 position: absolute;
@@ -20,4 +28,14 @@ font-feature-settings: 'pnum' on, 'lnum' on;
 color: #FC8B07;
 
 border: 2px solid #000000;
+};
+
+.nav {
+    background-color: #000000;
+    color: aliceblue;
+    display: flex;
+    justify-content:  space-between;
+    align-items: center;
+    gap: 2rem;
+    padding:  0 1rem;
 };
