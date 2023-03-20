@@ -1,0 +1,23 @@
+h1 {
+/* Erik Nielsen */
+
+position: absolute;
+width: 491px;
+height: 135px;
+left: calc(50% - 491px/2 - 329.5px);
+bottom: 2060px;
+
+/* Headers */
+font-family: 'Alice';
+font-style: normal;
+font-weight: 400;
+font-size: 96px;
+line-height: 110px;
+text-align: center;
+text-transform: uppercase;
+font-feature-settings: 'pnum' on, 'lnum' on;
+
+color: #FC8B07;
+
+border: 2px solid #000000;
+};
