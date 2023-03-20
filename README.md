@@ -1,2 +1,2 @@
-#eriknielsen.github.io
+# eriknielsen.github.io
 Personal website project
