@@ -1,13 +1,22 @@
 import { createRoot } from "react-dom/client";
-import BrowserRoutes from "./NavBar"
-import HeroHeader from "./Header";
+import { Link, BrowserRouter, Routes, Route } from "react-router-dom";
+import NavBar from "./components/NavBar";
+import HeroHeader from "./components/Header";
+import CV from "./components/CV";
+import Projects from "./components/Projects";
+import About from "./components/About";
 
 const App = () => {
   return (
-    <div>
+    <BrowserRouter>
       <HeroHeader />
-      <BrowserRoutes />
-    </div>
+      <NavBar />
+      <Routes>
+        <Route path="/about" component={About} element={<About />} />
+        <Route path="/curriculum-vitae" component={CV} element={<CV />} />
+        <Route path="/projects" component={Projects} element={<Projects />} />
+      </Routes>
+    </BrowserRouter>
   );
 };
 const container = document.getElementById("root");
