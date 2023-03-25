@@ -1,6 +1,7 @@
 import { createRoot } from "react-dom/client";
 import { Link, BrowserRouter, Routes, Route } from "react-router-dom";
-import NavBar from "./components/NavBar";
+import "@fontsource/raleway";
+
 import HeroHeader from "./components/Header";
 import CV from "./components/CV";
 import Projects from "./components/Projects";
@@ -10,11 +11,10 @@ const App = () => {
   return (
     <BrowserRouter>
       <HeroHeader />
-      <NavBar />
       <Routes>
-        <Route path="/about" component={About} element={<About />} />
-        <Route path="/curriculum-vitae" component={CV} element={<CV />} />
-        <Route path="/projects" component={Projects} element={<Projects />} />
+        <Route path="/curriculum-vitae" element={<CV />} />
+        <Route path="/projects" element={<Projects />} />
+        <Route path="/about" element={<About />} />
       </Routes>
     </BrowserRouter>
   );

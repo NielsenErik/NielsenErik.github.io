@@ -1,11 +1,15 @@
-import { createRoot } from "react-dom/client";
+import React, { Component } from "react";
+import ReactMarkdown from "react-markdown";
 import { Link, BrowserRouter, Routes, Route } from "react-router-dom";
 
 const About = () => {
   return (
-    <div className="curriculum">
-      <h1>About Me</h1>
-    </div>
+    <Link to={"/about"} className="about">
+      <div class="div-page">
+        <h1>About Me</h1>
+      </div>
+      <div></div>
+    </Link>
   );
 };
 export default About;

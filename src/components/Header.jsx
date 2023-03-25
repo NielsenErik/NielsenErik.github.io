@@ -1,18 +1,31 @@
-import { createRoot } from "react-dom/client";
 import { Link, BrowserRouter, Routes, Route } from "react-router-dom";
+
+import CV from "./CV";
+import About from "./About";
+import Projects from "./Projects";
 
 const HeroHeader = () => {
   return (
-    <section class="bgimage" id="home">
-      <div class="container-fluid">
-        <div class="row">
-          <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 hero-text">
-            <h2 class="hero_title">Hi, it's me Erik</h2>
-            <p class="hero_desc">I am Erik Nielsen</p>
-          </div>
+    <div class="container-header">
+      <div class="topnav" id="myTopnav">
+        <div class="title-container">
+          <Link to="" class="active">
+            <h1 class="home-title">Erik Nielsen</h1>
+          </Link>
+        </div>
+        <div class="nav-links-container">
+          <Link to="/curriculum-vitae" class="nav-links">
+            CV
+          </Link>
+          <Link to="/projects" class="nav-links">
+            Projects
+          </Link>
+          <Link to="/about" class="nav-links">
+            About
+          </Link>
         </div>
       </div>
-    </section>
+    </div>
   );
 };
 export default HeroHeader;
