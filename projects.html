@@ -25,11 +25,67 @@
       <h1>Projects</h1>
     </header>
 
-    <div class="wip">
-      <div class="label">Work in progress</div>
-      <p>This page is being written. Check back soon.</p>
-    </div>
-
+    <section id="ongoing">
+      <h2>Ongoing</h2>
+      <ul class="projects">
+        <li>
+          <h3>Explainable Hallucination Detection</h3>
+          <p>
+            Large language models can produce fluent answers that are factually wrong.
+            This project aims to detect when a model's answer is likely to be a hallucination,
+            and to explain why it was flagged rather than returning only a score.
+            The goal is a detector whose alarms are reliable, with a controlled false-alarm rate,
+            and light enough to run alongside the model as it generates.
+            It builds on probabilistic circuits, whose exact inference makes the scores
+            exact rather than approximate and the explanations probabilistic.
+          </p>
+          <ul class="tags">
+            <li>LLMs</li>
+            <li>Hallucination detection</li>
+            <li>Explainability</li>
+            <li>Probabilistic circuits</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Reliable Time Series Anomaly Detection</h3>
+          <p>
+            Monitoring systems built on multivariate sensor data need more than an anomaly score.
+            This project aims to detect when sensor readings become inconsistent with one another,
+            to indicate which sensors are responsible, and to keep working when some
+            of them are missing or unobserved.
+            The focus is on reliability: calibrated false-alarm rates and
+            behaviour that stays stable across training runs.
+            It builds on probabilistic circuits, whose exact inference guarantees
+            exact answers under missing data and probabilistic explanations of each alarm.
+          </p>
+          <ul class="tags">
+            <li>Time series</li>
+            <li>Anomaly detection</li>
+            <li>Reliability</li>
+            <li>Probabilistic circuits</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Explainable Fake News Detection</h3>
+          <p>
+            The same event is often reported by many outlets, and they do not always agree.
+            This project aims to detect misinformation at the level of individual claims
+            by comparing how different sources report the same event,
+            while estimating how reliable each source is.
+            Every verdict should come with an explanation that shows which sources
+            support or contradict the claim.
+            It builds on probabilistic circuits, whose exact inference guarantees
+            exact probabilities for each claim and makes the explanations probabilistic.
+          </p>
+          <ul class="tags">
+            <li>Misinformation</li>
+            <li>Fact verification</li>
+            <li>Explainability</li>
+            <li>Probabilistic circuits</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
 
     <footer>© 2026 Erik Nielsen</footer>
   </main>

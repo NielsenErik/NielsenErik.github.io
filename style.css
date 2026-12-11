@@ -246,3 +246,26 @@ section > p { margin: 0 0 14px; max-width: 64ch; }
 /* Link icons */
 .links a { display: inline-flex; align-items: center; gap: 8px; }
 .icon { width: 16px; height: 16px; flex: none; }
+
+/* Projects */
+.projects {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.projects > li {
+  padding: 0 0 0 16px;
+  margin-bottom: 32px;
+  border-left: 2px solid var(--border);
+}
+.projects > li:hover { border-left-color: var(--accent); }
+.projects h3 {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.projects p {
+  margin: 0 0 12px;
+  max-width: 64ch;
+  font-size: 0.95rem;
+}
